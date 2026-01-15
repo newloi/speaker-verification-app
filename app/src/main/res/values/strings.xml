@@ -1,0 +1,48 @@
+<resources>
+    <string name="app_name">Speaker Verification</string>
+    <string name="mic_require">Cần quyền Micro để thu âm giọng nói</string>
+    <string name="register_success">Đăng ký mẫu giọng nói thành công</string>
+    <string name="register_fail">Có lỗi xảy ra khi đăng ký mẫu giọng nói</string>
+    <string name="update_success">Cập nhật mẫu giọng nói thành công</string>
+    <string name="update_fail">Có lỗi xảy ra khi cập nhật mẫu giọng nói</string>
+
+    <!-- Home -->
+    <string name="app_title">Speaker Verification</string>
+    <string name="app_subtitle">Đăng ký và xác thực giọng nói của bạn</string>
+    <string name="register_voice">Đăng ký giọng nói</string>
+    <string name="recognize_voice">Nhận diện giọng nói</string>
+    <string name="permission_warning">Cần cấp quyền microphone để sử dụng chức năng này</string>
+    <string name="permission_accepted">Quyền đã được cấp. Bạn có thể sử dụng các chức năng"</string>
+
+    <!-- Register -->
+
+    <string name="speaker_id">Nhập MSSV của bạn</string>
+    <string name="speaker_name">Nhập tên của bạn</string>
+    <string name="register_instruction">Nhấn nút để thu âm giọng nói mẫu của bạn</string>
+    <string name="recording_text">Đang thu mẫu giọng nói</string>
+    <string name="record_done_text">Đã thu xong!</string>
+    <string name="reset">Reset</string>
+    <string name="save">Lưu mẫu</string>
+
+    <!-- Verify -->
+    <string name="recognize_instruction">Nhấn để nói, chúng tôi sẽ nhận diện bạn</string>
+    <string name="press_to_recognize">Nhấn để Nhận diện</string>
+    <string name="recognized_as">Bạn là: </string>
+    <string name="speaker">%1$s (%2$s)</string>
+    <string name="continue_action">Tiếp tục</string>
+    <string name="nobody_result">"Giọng nói chưa được đăng ký"</string>
+    <string name="list_speakers">Danh sách mẫu giọng nói</string>
+    <string name="sync_db">Đồng bộ dữ liệu</string>
+    <string name="set_threshold">Đặt ngưỡng xác thực"</string>
+    <string name="threshold_text">Nhận diện khi độ khớp vượt mức: %$s</string>
+
+    <!-- List speakers -->
+    <string name="student_id">MSSV: %$s</string>
+    <string name="no_speakers_registered">Chưa có mẫu giọng nói nào</string>
+    <string name="delete_success">Xóa mẫu giọng nói thành công</string>
+    <string name="delete_fail">Có lỗi xảy ra khi xóa mẫu giọng nói</string>
+    <string name="name_error_text">Tên không được để trống</string>
+    <string name="refresh">Làm mới</string>
+    <string name="search">Tìm kiếm</string>
+
+</resources>
